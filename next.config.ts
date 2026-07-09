@@ -16,6 +16,18 @@ const nextConfig: NextConfig = {
         source: "/assets/us-scenes/:file*",
         destination: "/us-scenes/:file*",
       },
+      // tryratio.io/interact — proxy to the product demo app (repo
+      // abdAhadh/ratio-mvp, Vercel project ratio-mvp, built with
+      // basePath /interact so client routing and assets stay under
+      // this prefix).
+      {
+        source: "/interact",
+        destination: "https://ratio-mvp.vercel.app/interact",
+      },
+      {
+        source: "/interact/:path*",
+        destination: "https://ratio-mvp.vercel.app/interact/:path*",
+      },
     ];
   },
 
