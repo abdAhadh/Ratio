@@ -14,7 +14,7 @@ import styles from "./site-nav.module.css";
  * (a labelled trigger that opens a hover/click dropdown of child links).
  * This keeps the bar uncluttered as more destinations are added: the
  * home-page explainer anchors live under a "Product" group, while
- * standalone destinations (Case study, Free MCP, FAQ) sit at top level.
+ * standalone destinations (Free MCP, FAQ) sit at top level.
  *
  * Reused by sibling landing pages (e.g. /mcp) that want a slimmed-down
  * nav: pass `navItems={[]}` to hide the centre cluster, `secondaryCta`
@@ -40,7 +40,6 @@ const DEFAULT_NAV_ITEMS: NavItem[] = [
       { label: "FAQ", href: "/#faq" },
     ],
   },
-  { label: "CASE STUDY", href: "/case-studies/dr-water" },
   { label: "FREE MCP", href: "/mcp" },
 ];
 

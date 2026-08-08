@@ -43,7 +43,6 @@ const NAV_COMPANY = [
     href: "https://www.linkedin.com/company/try-ratio/",
     external: true,
   },
-  { label: "Case Study", href: "/case-studies/dr-water" },
   { label: "Free MCP", href: "/mcp" },
   { label: "Request Demo", href: "/contact" },
 ];
